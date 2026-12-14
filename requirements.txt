@@ -1,5 +1,2 @@
 pandas == 2.2.3
-#ipykernel 
-#pathlib
-#numpy
-#matplotlib
+ipykernel
