@@ -12,7 +12,7 @@ In terminal:
 2. Activate environment:
     ```source setup.sh``` 
 Environment contains a requirement file and a bash script. 
-The requirements file adds a jupyter package, enabling a user to execute individual code chunks in the script (in VS Code) indicated by ```#%%``` above the line of code (select the `.venv` interpreter to enable). One can also execute the script as seen below. 
+The requirements file adds a jupyter package, enabling a user to execute individual code chunks in the script (in VS Code) if code is wrapped in ```#%%``` (select the `.venv` interpreter to enable). One can also execute the script as seen below. 
 
 3. Run scripts: 
      ```python [scriptname]``` 
