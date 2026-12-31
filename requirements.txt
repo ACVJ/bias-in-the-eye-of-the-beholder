@@ -8,3 +8,5 @@ evaluate
 datasets
 scikit-learn
 huggingface_hub
+nltk
+pyarrow

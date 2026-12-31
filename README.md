@@ -11,11 +11,18 @@ In terminal:
 
 2. Activate environment:
     ```source setup.sh``` 
-Environment contains a requirement file and a bash script. 
+Environment contains a requirement file and a bash script.
 
-3. Run scripts: 
-     ```python [scriptname]``` 
-Each script contains a number and a title, indicating order of execution and purpose of python script. 
+Code has been build in uCloud. If setup is bugging, one may attempt the following to troubleshhot:
+
+In terminal: 
+a. Attach environment: python3 -m ipykernel install --user --name=.venv 
+b. Install requirements: pip install -r requirements.txt
+c. Source environment: source venv: source .venv/bin/activate 
+One may refresh the page to see the kernel appear. 
+
+3. Open nobebooks and follow numerical indices.
+
 
 ## Data 
 In the data folder, you'll find the dataset used by Jad Doughman, Wael Khreich (2025), downloaded via the url https://zenodo.org/records/14203180. 
