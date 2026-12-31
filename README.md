@@ -16,9 +16,9 @@ Environment contains a requirement file and a bash script.
 Code has been build in uCloud. If setup is bugging, one may attempt the following to troubleshhot:
 
 In terminal: 
-a. Attach environment: python3 -m ipykernel install --user --name=.venv 
-b. Install requirements: pip install -r requirements.txt
-c. Source environment: source venv: source .venv/bin/activate 
+a. Attach environment: ```python3 -m ipykernel install --user --name=.venv``` 
+b. Install requirements: ```pip install -r requirements.txt```
+c. Source environment: ```source .venv/bin/activate ```
 One may refresh the page to see the kernel appear. 
 
 3. Open nobebooks and follow numerical indices.
