@@ -30,3 +30,11 @@ In the data folder, you'll find the dataset used by Jad Doughman, Wael Khreich (
 The data folder also contained an anonymized version of the data, where reviewer gender has been added, and reviewer names replaced with integer IDs. This is to protect privacy concerns. Concerns that are particularly relevant in a dataset, where there is a risk of incorrectly mapping harmful sentiment labels onto users. 
 
 The anonymous dataset was created by filtering emails, organisations and abbriviations from the original dataset with a regular expression. Then, using [genderize.io](https://genderize.io/) and manual annotation, gender was added for each unique review name. Sanity check was conducted through visual assessment. Each reviewer name was randomly assigned an integer, in the column "reviewer_id". Finally, the reviewer name column was dropped from the dataset. 
+
+## Analysis 
+This analysis completes classification of moview review datasets, as flagged with sexist content or not. 
+Notebook 1-2: completes descriptive statistics on the dataset with movie reivew. 
+Notebook 3-4: Fine-tuning distilled roBERTa model
+Notebook 5: Splitting reviews into sentences and tokenize input data
+Notebook 6: Assign probabilities for sentences based on logits from fine tuned model
+Notebook 7: Descriptive and statistical analysis of probability output. 
