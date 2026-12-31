@@ -1,4 +1,6 @@
-# Project Title
+# Bias in the Eye of the Beholder 
+
+This repository has been created as the product for the exam in the course "Natural Language Processing" in the master of Cognitive Science, autumn semester 2026. 
 
 ## Setup 
 The analysis is run on Python 3.12.3. 
